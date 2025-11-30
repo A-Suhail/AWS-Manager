@@ -1,0 +1,24 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "fs",
+  "description": "Filesystem permissions for folder uploads",
+  "windows": ["main"],
+  "permissions": [
+    "fs:default",
+
+    "fs:allow-all",
+
+    "fs:allow-read-file",
+    "fs:allow-read-text-file",
+    "fs:allow-read-dir",
+    "fs:allow-read-dir",
+
+    "fs:read-dirs",
+    "fs:read-files",
+    "fs:read-all",
+    "fs:read-meta",
+
+    "fs:allow-stat"
+  ],
+  "capabilities": []
+}

@@ -1,0 +1,46 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Svelte/Vite
+/.svelte-kit/
+/dist/
+/build/
+/.vite/
+
+# Tailwind / PostCSS caches
+.cache/
+
+# Tauri / Rust
+/src-tauri/target/
+/src-tauri/*.rs.bk
+**/*.rs.bk
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.*.private
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary
+*.log
+*.tmp
+
+# Binary bundles (do not check installers into git)
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
